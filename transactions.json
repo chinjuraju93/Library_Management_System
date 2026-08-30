@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "book_id": 5,
+    "book_title": "SQL for Beginners",
+    "member_id": 2,
+    "member_name": "Chinju T Raju",
+    "status": "Returned",
+    "return_date": "2026-08-30",
+    "fine": 0
+  },
+  {
+    "id": 2,
+    "book_id": 2,
+    "book_title": "Data Analytics with Python",
+    "member_id": 2,
+    "member_name": "Chinju T Raju",
+    "status": "Issued"
+  },
+  {
+    "id": 3,
+    "book_id": 1,
+    "book_title": "Python Programming",
+    "member_id": 2,
+    "member_name": "Chinju T Raju",
+    "status": "Returned"
+  },
+  {
+    "id": 4,
+    "book_id": 4,
+    "book_title": "Machine Learning Basics",
+    "member_id": 1,
+    "member_name": "Chinju T Raju",
+    "status": "Issued"
+  },
+  {
+    "id": 5,
+    "book_id": 5,
+    "book_title": "SQL for Beginners",
+    "member_id": 4,
+    "member_name": "Edger",
+    "issue_date": "2026-08-30",
+    "due_date": "2026-08-31",
+    "status": "Issued"
+  }
+]

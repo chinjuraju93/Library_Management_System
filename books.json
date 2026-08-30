@@ -1,0 +1,72 @@
+[
+  {
+    "id": 2,
+    "title": "Data Analytics with Python",
+    "author": "Jane Brown",
+    "category": "Data Science",
+    "available": false,
+    "isbn": "LEGACY-2",
+    "copies_total": 1,
+    "copies_available": 0
+  },
+  {
+    "id": 3,
+    "title": "DA",
+    "author": "Peter Bruce",
+    "category": "Data Analytics",
+    "available": false,
+    "isbn": "LEGACY-3",
+    "copies_total": 1,
+    "copies_available": 0
+  },
+  {
+    "id": 4,
+    "title": "Machine Learning Basics",
+    "author": "Emily Davis",
+    "category": "Artificial Intelligence",
+    "available": false,
+    "isbn": "LEGACY-4",
+    "copies_total": 1,
+    "copies_available": 0
+  },
+  {
+    "id": 5,
+    "title": "SQL for Beginners",
+    "author": "David Miller",
+    "category": "Database",
+    "available": false,
+    "isbn": "LEGACY-5",
+    "copies_total": 1,
+    "copies_available": 0
+  },
+  {
+    "id": 6,
+    "title": "Practical Statistics for Data Scientists",
+    "author": "Peter Bruce",
+    "category": "Statistics",
+    "available": true,
+    "isbn": "LEGACY-6",
+    "copies_total": 1,
+    "copies_available": 1
+  },
+  {
+    "id": 7,
+    "title": "Python for Data Analysis",
+    "author": "Wes McKinney",
+    "category": "Data Analytics",
+    "available": true,
+    "isbn": "LEGACY-7",
+    "copies_total": 1,
+    "copies_available": 1
+  },
+  {
+    "id": 8,
+    "title": "Python Programming",
+    "author": "John Smith",
+    "category": "Programming",
+    "available": true,
+    "isbn": "LEGACY-8",
+    "copies_total": 1,
+    "copies_available": 1
+  }
+]
